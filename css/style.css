@@ -870,6 +870,17 @@ img {
   height: auto;
 }
 
+/* GitHub download card */
+.gh-card {
+  flex: 0 1 42%;
+}
+
+.gh-logo {
+  width: clamp(38px, 4.6vw, 64px);
+  height: auto;
+  color: #ffffff;
+}
+
 /* media cards (showcase) */
 .card-media .media {
   width: 92%;
