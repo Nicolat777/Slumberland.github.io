@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#211b23">
-  <title>血色王冠 · Slumberland</title>
+  <title>The Bloodstained Crown · Slumberland</title>
   <link rel="icon" href="index.icon.png">
   <style>
     * { box-sizing: border-box; }
@@ -24,24 +24,24 @@
   </style>
 </head>
 <body>
-  <nav aria-label="游戏导航">
-    <a class="back" href="../../choose.html"><span aria-hidden="true">←</span><span id="back">返回游戏选择</span></a>
-    <a class="credits" href="credits.html" target="_blank" rel="noopener" id="credits">制作与授权</a>
+  <nav aria-label="Game navigation">
+    <a class="back" href="../../choose.html"><span aria-hidden="true">←</span><span id="back">Back to games</span></a>
+    <a class="credits" href="credits.html" target="_blank" rel="noopener" id="credits">Credits &amp; licenses</a>
   </nav>
-  <aside id="orientation">横屏游玩，卡牌文字更清楚。</aside>
-  <iframe id="game" src="player.html" title="血色王冠" allowfullscreen allow="fullscreen; autoplay; gamepad"></iframe>
+  <aside id="orientation">Rotate your screen for larger card text.</aside>
+  <iframe id="game" src="player.html" title="The Bloodstained Crown" allowfullscreen allow="fullscreen; autoplay; gamepad"></iframe>
   <script>
     const game = document.getElementById('game');
-    let english = false;
-    try { english = JSON.parse(localStorage.getItem('pttlb_prefs') || '{}').lang === 'en'; } catch {}
-    if (english) {
-      document.documentElement.lang = 'en';
-      document.title = 'The Bloodstained Crown · Slumberland';
-      document.querySelector('nav').setAttribute('aria-label', 'Game navigation');
-      document.getElementById('back').textContent = 'Back to games';
-      document.getElementById('credits').textContent = 'Credits & licenses';
-      document.getElementById('orientation').textContent = 'Rotate your screen for larger card text.';
-      game.title = 'The Bloodstained Crown';
+    let chinese = false;
+    try { chinese = JSON.parse(localStorage.getItem('pttlb_prefs') || '{}').lang === 'zh'; } catch {}
+    if (chinese) {
+      document.documentElement.lang = 'zh-CN';
+      document.title = '血色王冠 · Slumberland';
+      document.querySelector('nav').setAttribute('aria-label', '游戏导航');
+      document.getElementById('back').textContent = '返回游戏选择';
+      document.getElementById('credits').textContent = '制作与授权';
+      document.getElementById('orientation').textContent = '横屏游玩，卡牌文字更清楚。';
+      game.title = '血色王冠';
     }
     window.addEventListener('message', (event) => {
       if (event.origin === location.origin && event.source === game.contentWindow && event.data === 'bloodstained-crown:quit') {

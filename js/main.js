@@ -175,10 +175,10 @@
 
   /* ---------------- state ---------------- */
   const PREF_KEY = "pttlb_prefs";
-  let prefs = { lang: "zh", music: false, volume: 100 };
+  let prefs = { lang: "en", music: false, volume: 100 };
   try {
     const saved = JSON.parse(localStorage.getItem(PREF_KEY) || "{}");
-    if (saved.lang) prefs.lang = saved.lang;
+    if (saved.lang === "en" || saved.lang === "zh") prefs.lang = saved.lang;
     if (typeof saved.music === "boolean") prefs.music = saved.music;
     if (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 100) {
       prefs.volume = saved.volume;

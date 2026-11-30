@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>血色王冠 · 制作与授权</title>
+  <title>The Bloodstained Crown · Credits</title>
   <style>
     html { background: #211b23; color: #efe3cf; font: 18px/1.6 Georgia, "Songti SC", serif; }
     main { max-width: 38rem; margin: 0 auto; padding: 2rem 1.15rem; }
@@ -15,16 +15,16 @@
 </head>
 <body>
   <main>
-    <a href="../../choose.html" data-en="← Back to games">← 返回游戏选择</a>
-    <h1 data-en="The Bloodstained Crown">血色王冠</h1>
-    <h2 data-en="Game engine">游戏引擎</h2>
+    <a href="../../choose.html" data-zh="← 返回游戏选择">← Back to games</a>
+    <h1 data-zh="血色王冠">The Bloodstained Crown</h1>
+    <h2 data-zh="游戏引擎">Game engine</h2>
     <p>Godot Engine 4.7.2</p>
     <ul>
-      <li><a href="licenses/GODOT_LICENSE.txt" data-en="Godot Engine · MIT License">Godot Engine · MIT 许可证</a></li>
-      <li><a href="licenses/GODOT_COMPONENTS.txt" data-en="Godot third-party notices">Godot 第三方组件授权</a></li>
-      <li><a href="https://godotengine.org/license/" data-en="Godot’s licensing information">Godot 官方授权说明</a></li>
+      <li><a href="licenses/GODOT_LICENSE.txt" data-zh="Godot Engine · MIT 许可证">Godot Engine · MIT License</a></li>
+      <li><a href="licenses/GODOT_COMPONENTS.txt" data-zh="Godot 第三方组件授权">Godot third-party notices</a></li>
+      <li><a href="https://godotengine.org/license/" data-zh="Godot 官方授权说明">Godot’s licensing information</a></li>
     </ul>
-    <h2 data-en="Typefaces">游戏字体</h2>
+    <h2 data-zh="游戏字体">Typefaces</h2>
     <ul>
       <li><a href="licenses/pirata-one.txt">Pirata One</a></li>
       <li><a href="licenses/almendra.txt">Almendra</a></li>
@@ -34,10 +34,10 @@
   </main>
   <script>
     try {
-      if (JSON.parse(localStorage.getItem('pttlb_prefs') || '{}').lang === 'en') {
-        document.documentElement.lang = 'en';
-        document.title = 'The Bloodstained Crown · Credits';
-        for (const element of document.querySelectorAll('[data-en]')) element.textContent = element.dataset.en;
+      if (JSON.parse(localStorage.getItem('pttlb_prefs') || '{}').lang === 'zh') {
+        document.documentElement.lang = 'zh-CN';
+        document.title = '血色王冠 · 制作与授权';
+        for (const element of document.querySelectorAll('[data-zh]')) element.textContent = element.dataset.zh;
       }
     } catch {}
   </script>
